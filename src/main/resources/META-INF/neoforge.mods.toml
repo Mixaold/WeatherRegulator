@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="${loader_range}"
+license="MIT"
+issueTrackerURL="https://github.com/Mixaold/WeatherRegulator/issues"
+
+[[mods]]
+modId="${id}"
+version="${version}"
+displayName="${name}"
+displayURL="https://github.com/Mixaold/WeatherRegulator"
+logoFile="assets/weatherregulator/icon.png"
+authors="Mixaold"
+description='''Server-friendly weather frequency & duration regulator with presets, live sliders, coupled thunderstorms, per-dimension overrides, and in-game /weatherreg commands.'''
+
+[[mixins]]
+config="${id}.mixins.json"
+
+[[dependencies.${id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${loader_dep_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft}"
+    ordering="NONE"
+    side="BOTH"

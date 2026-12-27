@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "net.weatherregulator.mixin",
+	"compatibilityLevel": "${compat_level}"${refmap_entry},
+	"mixins": [
+		"CommandsMixin",
+		"ServerLevelWeatherMixin",
+		"WeatherCommandMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

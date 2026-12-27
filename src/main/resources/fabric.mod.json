@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "${id}",
+	"version": "${version}",
+	"name": "${name}",
+	"description": "Server-friendly weather frequency & duration regulator with presets, live sliders, coupled thunderstorms, per-dimension overrides, and in-game /weatherreg commands.",
+	"authors": [
+		"Mixaold"
+	],
+	"contact": {
+		"sources": "https://github.com/Mixaold/WeatherRegulator",
+		"issues": "https://github.com/Mixaold/WeatherRegulator/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/weatherregulator/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.weatherregulator.WeatherRegulatorMod"
+		],
+		"client": [
+			"net.weatherregulator.client.WeatherRegulatorModClient"
+		],
+		"modmenu": [
+			"net.weatherregulator.client.config.WeatherRegulatorModMenu"
+		]
+	},
+	"mixins": [
+		"weatherregulator.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=${loader}",
+		"minecraft": "${minecraft}",
+		"java": "${java}"
+	},
+	"suggests": {
+		"cloth-config": "*",
+		"modmenu": "*"
+	}
+}

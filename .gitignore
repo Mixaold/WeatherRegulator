@@ -1,0 +1,11 @@
+.gradle/
+build/
+versions/*/build/
+versions/*/.gradle/
+run/
+dist/
+out/
+*.iml
+.idea/
+.vscode/
+.DS_Store
