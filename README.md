@@ -23,6 +23,16 @@
 
 ---
 
+## Screenshots
+
+| Live Cloth Config Regulator | In-Game Server Commands (`/weatherreg`) |
+| :---: | :---: |
+| ![Live Cloth Config Regulator](media/gallery/01-config-gui-regulator.png) | ![In-Game Server Commands](media/gallery/02-ingame-commands.png) |
+
+![Presets & Quick Commands Overview](media/gallery/03-presets-overview.png)
+
+---
+
 ## Why Weather Regulator?
 
 In vanilla Minecraft, rain starts every **10 minutes to 2.5 hours** (average 80 minutes). On survival servers and cozy modpacks, that quickly feels nonstop.
